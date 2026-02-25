@@ -1,0 +1,442 @@
+@media (max-width: 1024px) {
+    .container {
+        max-width: 768px;
+        padding: 0 40px;
+    }
+
+    .header__img {
+        margin-left: 40px;
+        margin-right: auto;
+    }
+
+    .nav__list {
+        gap: 40px;
+    }
+
+    .hero__container {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    .hero__image {
+        width: 100%;
+        height: auto;
+        padding: 60px 0;
+    }
+
+    .hero__image img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .hero__content {
+        padding: 40px 40px 60px;
+    }
+
+    .hero__title {
+        font-size: 48px;
+    }
+
+    .catalog__header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .catalog__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .promo__content {
+        max-width: 600px;
+    }
+
+    .promo__title {
+        font-size: 36px;
+    }
+
+    .team__container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .team__image-wrapper {
+        width: 100%;
+        max-width: 445px;
+        margin: 0 auto;
+    }
+
+    .team__content {
+        padding-left: 0;
+    }
+
+    .footer__main {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer__column--socials {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 32px;
+    }
+
+    .header__container {
+        padding: 20px 32px;
+    }
+
+    .header__img {
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .header__burger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .burger__line {
+        width: 25px;
+        height: 2px;
+        background-color: #2C2C2C;
+        transition: all 0.3s ease;
+    }
+
+    .hero__image {
+        padding: 40px 0;
+    }
+
+    .hero__image img {
+        max-width: 300px;
+    }
+
+    .hero__content {
+        padding: 30px 32px 50px;
+    }
+
+    .hero__title {
+        font-size: 36px;
+    }
+
+    .hero__descr {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+
+    .hero__link {
+        padding: 18px 50px;
+        font-size: 18px;
+    }
+
+    .catalog {
+        padding: 60px 0;
+    }
+
+    .catalog__title {
+        font-size: 32px;
+    }
+
+    .catalog__header {
+        margin-bottom: 40px;
+    }
+
+    .catalog__tabs {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .catalog__tab {
+        padding: 10px 28px;
+        font-size: 16px;
+    }
+
+    .catalog__grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .catalog__name {
+        font-size: 26px;
+    }
+
+    .catalog__button {
+        width: 100%;
+        max-width: 310px;
+    }
+
+    .promo {
+        min-height: auto;
+    }
+
+    .promo__container {
+        padding: 60px 32px;
+    }
+
+    .promo__star {
+        width: 60px;
+        height: 60px;
+    }
+
+    .promo__title {
+        font-size: 32px;
+        padding-left: 80px;
+        max-width: 400px;
+    }
+
+    .promo__descr {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    .promo__descr:last-of-type {
+        margin-bottom: 40px;
+    }
+
+    .promo__link {
+        padding: 18px 50px;
+        font-size: 18px;
+    }
+
+    .team {
+        padding: 60px 0;
+    }
+
+    .team__title {
+        font-size: 32px;
+    }
+
+    .team__descr {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .team__grid {
+        justify-content: center;
+    }
+
+    .footer {
+        padding: 40px 0;
+    }
+
+    .footer__main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 0 32px;
+    }
+
+    .footer__column--socials {
+        grid-column: 1;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .header__container {
+        padding: 16px 20px;
+    }
+
+    .hero__content {
+        padding: 24px 20px 40px;
+    }
+
+    .hero__title {
+        font-size: 32px;
+        margin-bottom: 16px;
+    }
+
+    .hero__descr {
+        font-size: 15px;
+        margin-bottom: 32px;
+    }
+
+    .hero__link {
+        padding: 16px 40px;
+        font-size: 16px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .catalog {
+        padding: 50px 0;
+    }
+
+    .catalog__container {
+        padding: 0 20px;
+    }
+
+    .catalog__title {
+        font-size: 28px;
+    }
+
+    .catalog__tab {
+        padding: 10px 24px;
+        font-size: 15px;
+    }
+
+    .catalog__name {
+        font-size: 24px;
+    }
+
+    .catalog__author,
+    .catalog__description {
+        font-size: 16px;
+    }
+
+    .catalog__price {
+        font-size: 22px;
+    }
+
+    .promo__container {
+        padding: 50px 20px;
+    }
+
+    .promo__star {
+        width: 50px;
+        height: 50px;
+    }
+
+    .promo__title {
+        font-size: 28px;
+        padding-left: 70px;
+        max-width: 320px;
+    }
+
+    .promo__descr {
+        font-size: 15px;
+    }
+
+    .promo__link {
+        padding: 16px 40px;
+        font-size: 16px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .team {
+        padding: 50px 0;
+    }
+
+    .team__container {
+        padding: 0 20px;
+    }
+
+    .team__title {
+        font-size: 28px;
+    }
+
+    .team__descr {
+        font-size: 15px;
+    }
+
+    .team__photo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .footer__main {
+        padding: 0 20px;
+        gap: 24px;
+    }
+
+    .footer__subtitle {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .footer__phone,
+    .footer__link,
+    .footer__text {
+        font-size: 16px;
+    }
+
+    .footer__list {
+        gap: 6px;
+    }
+}
+
+@media (max-width: 360px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .header__container {
+        padding: 16px;
+    }
+
+    .hero__content {
+        padding: 20px 16px 32px;
+    }
+
+    .hero__title {
+        font-size: 28px;
+    }
+
+    .hero__image img {
+        max-width: 250px;
+    }
+
+    .catalog__container,
+    .team__container {
+        padding: 0 16px;
+    }
+
+    .catalog__title,
+    .promo__title,
+    .team__title {
+        font-size: 26px;
+    }
+
+    .promo__container {
+        padding: 40px 16px;
+    }
+
+    .promo__title {
+        max-width: 280px;
+    }
+
+    .footer__main {
+        padding: 0 16px;
+    }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero__container,
+    .catalog,
+    .promo,
+    .team {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .hero__image {
+        padding: 30px 0;
+    }
+}
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ink. House - Репродукции картин</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="media.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <img class="header__img" src="/images/Frame 85.svg" alt="Ink. House" />
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#reproductions" tabindex="0">Репродукции</a></li>
+                    <li class="nav__item"><a href="#new" tabindex="0">Новинки</a></li>
+                    <li class="nav__item"><a href="#about" tabindex="0">О нас</a></li>
+                    <li class="nav__item"><img src="/images/Frame 217.svg" alt="123"></li>
+                </ul>
+            </nav>
+            <div class="header__icons">
+                <button class="header__icon" aria-label="Корзина">
+                    <img src="images/cart.svg" alt="" />
+                </button>
+                <button class="header__burger burger" aria-label="Открыть меню">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container container">
+                <div class="hero__image">
+                    <img src="./images/Layer 0 1.png" alt="Птица" />
+                </div>
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Реплики картин<br />от <span class="hero__highlight">Ink. House</span>
+                    </h1>
+                    <p class="hero__descr">
+                        Высокое качество отрисовки на плотной бумаге или льняном холсте. Редкие произведения, доступные цены.
+                    </p>
+                    <a href="#reproductions" class="hero__link" tabindex="0">Продукция</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog" id="reproductions">
+            <div class="container catalog__container">
+                <div class="catalog__header">
+                    <h2 class="catalog__title">Репродукции</h2>
+                    <div class="catalog__tabs">
+                        <button class="catalog__tab catalog__tab--active">Франция</button>
+                        <button class="catalog__tab">Германия</button>
+                        <button class="catalog__tab">Англия</button>
+                    </div>
+                </div>
+                <div class="catalog__grid">
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="/images/03 (4).jpg" alt="Охота Амура" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Марсель Руссо</p>
+                            <h3 class="catalog__name">Охота Амура</h3>
+                            <p class="catalog__description">Холст, масло (50х80)</p>
+                            <p class="catalog__price">14 500 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="images/03.jpg" alt="Дама с собачкой" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Анри Селин</p>
+                            <h3 class="catalog__name">Дама с собачкой</h3>
+                            <p class="catalog__description">Акрил, бумага (50х80)</p>
+                            <p class="catalog__price">16 500 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="/images/03 (1).jpg" alt="Процедура" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Франсуа Дюпон</p>
+                            <h3 class="catalog__name">Процедура</h3>
+                            <p class="catalog__description">Цветная литография (40х60)</p>
+                            <p class="catalog__price">20 000 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="/images/03 (3).jpg" alt="Роза" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Луи Детуш</p>
+                            <h3 class="catalog__name">Роза</h3>
+                            <p class="catalog__description">Бумага, акрил (50х80)</p>
+                            <p class="catalog__price">12 000 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="/images/03 (2).jpg" alt="Птичья трапеза" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Франсуа Дюпон</p>
+                            <h3 class="catalog__name">Птичья трапеза</h3>
+                            <p class="catalog__description">Цветная литография (40х60)</p>
+                            <p class="catalog__price">22 500 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="catalog__card card">
+                        <div class="catalog__wrapp">
+                            <img src="/images/03 (5).jpg" alt="Пейзаж с рыбой" />
+                        </div>
+                        <div class="catalog__content">
+                            <p class="catalog__author">Пьер Моранж</p>
+                            <h3 class="catalog__name">Пейзаж с рыбой</h3>
+                            <p class="catalog__description">Цветная литография (40х60)</p>
+                            <p class="catalog__price">20 000 руб</p>
+                            <button class="catalog__button">
+                                <span class="catalog__text">В корзину</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo" id="new">
+            <div class="container promo__container">
+                <div class="promo__content">
+                    <div class="promo__star">
+                        <img src="./images/Star 2.png" alt="" />
+                    </div>
+                    <h2 class="promo__title">
+                        Новая коллекция французских авторов
+                    </h2>
+                    <p class="promo__descr">
+                        Сложно сказать, почему акционеры крупнейших компаний призывают нас к новым свершениям, которые, в свою очередь, должны быть заблокированы в рамках своих собственных рациональных ограничений.
+                    </p>
+                    <p class="promo__descr">
+                        Принимая во внимание показатели успешности, граница обучения кадров предопределяет высокую востребованность направлений прогрессивного развития.
+                    </p>
+                    <a href="#" class="promo__link" tabindex="0">Ознакомиться</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="team" id="about">
+            <div class="container team__container">
+                <div class="team__image-wrapper">
+                    <img src="/images/Group 210.png" alt="Наша команда" />
+                </div>
+                <div class="team__content">
+                    <h2 class="team__title">Наша команда</h2>
+                    <p class="team__descr">
+                        Значимость этих проблем настолько очевидна, что базовый вектор развития позволяет оценить значение экспериментов, поражающих по своей масштабности и грандиозности. Мы вынуждены отталкиваться от того, что консультация с широким активом.
+                    </p>
+                    <div class="team__grid">
+                        <article class="team__card">
+                            <div class="team__photo">
+                                <img src="images/Ellipse 30.png" alt="Ольга Соколова" />
+                            </div>
+                        </article>
+
+                        <article class="team__card">
+                            <div class="team__photo">
+                                <img src="images/Ellipse 31.jpg" alt="Александр Бернадо" />
+                            </div>
+                        </article>
+
+                        <article class="team__card">
+                            <div class="team__photo">
+                                <img src="images/Ellipse 32.jpg" alt="Виктория Шульц" />
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__column footer__column--logo">
+                    <div class="footer__logo">
+                        <img src="/images/Frame 85.svg" alt="Ink. House" />
+                    </div>
+                    <address class="footer__address">
+                        <a href="tel:+79995435454" class="footer__phone">+7 (999) 543-54-54</a>
+                        <p class="footer__text">Мастерская</p>
+                    </address>
+                </div>
+                <nav class="footer__column">
+                    <h4 class="footer__subtitle">Репродукции</h4>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Франция</a></li>
+                        <li><a href="#" class="footer__link">Германия</a></li>
+                        <li><a href="#" class="footer__link">Англия</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer__column">
+                    <h4 class="footer__subtitle">Новинки</h4>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">2021</a></li>
+                        <li><a href="#" class="footer__link">2020</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer__column">
+                    <h4 class="footer__subtitle">О нас</h4>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Художники</a></li>
+                        <li><a href="#" class="footer__link">Менеджеры</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__column footer__column--socials">
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social" aria-label="Facebook">
+                            <img src="/images/Frame.svg" alt="" />
+                        </a>
+                        <a href="#" class="footer__social" aria-label="Instagram">
+                            <img src="/images/Frame (1).svg" alt="" />
+                        </a>
+                        <a href="#" class="footer__social" aria-label="YouTube">
+                            <img src="/images/Frame (2).svg" alt="" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
